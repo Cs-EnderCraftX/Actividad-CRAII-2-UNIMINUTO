@@ -1,0 +1,41 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+32
+'ingrese un numero entre 1 y 10'
+5
+1
+6
+numero
+7
+0
+1
+26
+numero >=1 and numero <=10
+4
+1
+42
+'ERROR: El numero debe estar entre 1 y 10'
+13
+7
+0
+1
+16
+numero MOD 2 = 0
+4
+1
+19
+numero , 'es IMPAR'
+13
+4
+1
+17
+numero , 'es PAR'
+13
+13
+1
